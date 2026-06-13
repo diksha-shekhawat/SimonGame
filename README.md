@@ -36,6 +36,7 @@ Simon-Says-Game/
 ├── style.css
 ├── app.js
 └── README.md
+|___Screenshot.png
 ```
 
 ## Game Logic
