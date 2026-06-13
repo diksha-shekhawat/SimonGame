@@ -1,0 +1,33 @@
+.green{
+    background-color: #63aac0;
+}
+.red{
+    background-color: #d95980;
+}
+.yellow{
+    background-color: #f99b45;
+}
+.blue{
+    background-color: #819ff9;
+}
+.btn{
+    width: 200px;
+    height:200px;
+    border-radius: 20%;
+    border:10px solid black;
+    margin:2rem;
+}
+.btn-container{
+    display:flex;
+    justify-content: center;
+}
+h1, h2{
+    justify-content: center;
+    display: flex;
+}
+.flash{
+    background-color: white;
+}
+.userFlash{
+    background-color: greenyellow !important;;
+}
