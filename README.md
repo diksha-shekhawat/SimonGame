@@ -2,6 +2,8 @@
 
 A simple Simon Says memory game built using **HTML, CSS, and JavaScript**.
 
+🔗 **Live Demo:** https://diksha-shekhawat.github.io/SimonGame/
+
 ## How to Play
 
 1. Press any key to start the game.
